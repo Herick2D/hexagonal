@@ -1,0 +1,85 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C40AA646-1184-4086-823E-D43DCE3B1525}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.Domain", "src\BookManager.Domain\BookManager.Domain.csproj", "{10569CE9-A5A3-4852-B30B-9913A004A902}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.Ports", "src\BookManager.Ports\BookManager.Ports.csproj", "{2824C1D0-D6E5-42B1-AF0B-3BEC19EE2760}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.Application", "src\BookManager.Application\BookManager.Application.csproj", "{1E755128-7873-491B-BF8B-582052173C20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.Adapters.Persistence", "src\BookManager.Adapters.Persistence\BookManager.Adapters.Persistence.csproj", "{E167E654-07BE-422C-A2B1-396E3561FF6C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.Adapters.Messaging", "src\BookManager.Adapters.Messaging\BookManager.Adapters.Messaging.csproj", "{1E42838B-B8C5-4924-8D2B-79735ECF0D22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.API", "src\BookManager.API\BookManager.API.csproj", "{B418DC0D-6379-4671-99FB-FC5FB38294C0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A62DC2BD-9FC1-42B4-9D5A-2FA9FAA3FDE2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.Domain.Tests", "tests\BookManager.Domain.Tests\BookManager.Domain.Tests.csproj", "{21B74841-5AFB-4C4C-8250-AB7E35B3F6F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.Application.Tests", "tests\BookManager.Application.Tests\BookManager.Application.Tests.csproj", "{26633F06-E1B9-4CAB-9009-437812B977B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookManager.Architecture.Tests", "tests\BookManager.Architecture.Tests\BookManager.Architecture.Tests.csproj", "{2B2BAD32-FDC6-4059-B5CD-9E3E9F452AB8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10569CE9-A5A3-4852-B30B-9913A004A902}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10569CE9-A5A3-4852-B30B-9913A004A902}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10569CE9-A5A3-4852-B30B-9913A004A902}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10569CE9-A5A3-4852-B30B-9913A004A902}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2824C1D0-D6E5-42B1-AF0B-3BEC19EE2760}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2824C1D0-D6E5-42B1-AF0B-3BEC19EE2760}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2824C1D0-D6E5-42B1-AF0B-3BEC19EE2760}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2824C1D0-D6E5-42B1-AF0B-3BEC19EE2760}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E755128-7873-491B-BF8B-582052173C20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E755128-7873-491B-BF8B-582052173C20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E755128-7873-491B-BF8B-582052173C20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E755128-7873-491B-BF8B-582052173C20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E167E654-07BE-422C-A2B1-396E3561FF6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E167E654-07BE-422C-A2B1-396E3561FF6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E167E654-07BE-422C-A2B1-396E3561FF6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E167E654-07BE-422C-A2B1-396E3561FF6C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E42838B-B8C5-4924-8D2B-79735ECF0D22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E42838B-B8C5-4924-8D2B-79735ECF0D22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E42838B-B8C5-4924-8D2B-79735ECF0D22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E42838B-B8C5-4924-8D2B-79735ECF0D22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B418DC0D-6379-4671-99FB-FC5FB38294C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B418DC0D-6379-4671-99FB-FC5FB38294C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B418DC0D-6379-4671-99FB-FC5FB38294C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B418DC0D-6379-4671-99FB-FC5FB38294C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21B74841-5AFB-4C4C-8250-AB7E35B3F6F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21B74841-5AFB-4C4C-8250-AB7E35B3F6F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21B74841-5AFB-4C4C-8250-AB7E35B3F6F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21B74841-5AFB-4C4C-8250-AB7E35B3F6F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26633F06-E1B9-4CAB-9009-437812B977B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26633F06-E1B9-4CAB-9009-437812B977B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26633F06-E1B9-4CAB-9009-437812B977B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26633F06-E1B9-4CAB-9009-437812B977B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B2BAD32-FDC6-4059-B5CD-9E3E9F452AB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B2BAD32-FDC6-4059-B5CD-9E3E9F452AB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B2BAD32-FDC6-4059-B5CD-9E3E9F452AB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B2BAD32-FDC6-4059-B5CD-9E3E9F452AB8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{10569CE9-A5A3-4852-B30B-9913A004A902} = {C40AA646-1184-4086-823E-D43DCE3B1525}
+		{2824C1D0-D6E5-42B1-AF0B-3BEC19EE2760} = {C40AA646-1184-4086-823E-D43DCE3B1525}
+		{1E755128-7873-491B-BF8B-582052173C20} = {C40AA646-1184-4086-823E-D43DCE3B1525}
+		{E167E654-07BE-422C-A2B1-396E3561FF6C} = {C40AA646-1184-4086-823E-D43DCE3B1525}
+		{1E42838B-B8C5-4924-8D2B-79735ECF0D22} = {C40AA646-1184-4086-823E-D43DCE3B1525}
+		{B418DC0D-6379-4671-99FB-FC5FB38294C0} = {C40AA646-1184-4086-823E-D43DCE3B1525}
+		{21B74841-5AFB-4C4C-8250-AB7E35B3F6F6} = {A62DC2BD-9FC1-42B4-9D5A-2FA9FAA3FDE2}
+		{26633F06-E1B9-4CAB-9009-437812B977B3} = {A62DC2BD-9FC1-42B4-9D5A-2FA9FAA3FDE2}
+		{2B2BAD32-FDC6-4059-B5CD-9E3E9F452AB8} = {A62DC2BD-9FC1-42B4-9D5A-2FA9FAA3FDE2}
+	EndGlobalSection
+EndGlobal

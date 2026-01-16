@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\BookManager.Domain\BookManager.Domain.csproj" />
+    <ProjectReference Include="..\BookManager.Ports\BookManager.Ports.csproj" />
+    <ProjectReference Include="..\BookManager.Application\BookManager.Application.csproj" />
+    <ProjectReference Include="..\BookManager.Adapters.Persistence\BookManager.Adapters.Persistence.csproj" />
+    <ProjectReference Include="..\BookManager.Adapters.Messaging\BookManager.Adapters.Messaging.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>
